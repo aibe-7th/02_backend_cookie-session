@@ -4,7 +4,7 @@
 [![Jakarta EE](https://img.shields.io/badge/Jakarta%20EE-10-blue.svg)]()
 [![Servlet](https://img.shields.io/badge/Servlet-6.0-green.svg)]()
 
-이 프로젝트는 웹 애플리케이션 개발에서 필수적인 **쿠키(Cookie)**와 **세션(Session)**을 통한 상태 유지 기법 및 간단한 **인증/인가** 메커니즘을 학습하기 위한 실습 저장소입니다.
+이 프로젝트는 웹 애플리케이션 개발에서 필수적인 **쿠키(Cookie)** 및 **세션(Session)** 을 통한 상태 유지 기법 및 간단한 **인증/인가** 메커니즘을 학습하기 위한 실습 저장소입니다.
 
 ---
 
